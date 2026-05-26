@@ -1,0 +1,9 @@
+#include<stdio.h>
+
+int main(){
+
+ printf("welcome to FT 24/25");
+
+return 0;
+
+}
