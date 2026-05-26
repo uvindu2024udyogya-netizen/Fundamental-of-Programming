@@ -1,0 +1,9 @@
+#incude<stdio.h>
+
+int main(){
+
+ printf("Hello Seusl World!!!");
+
+ return 0;
+
+}
